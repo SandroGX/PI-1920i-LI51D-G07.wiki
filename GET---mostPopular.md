@@ -4,7 +4,7 @@ Limit number of games returned with parameter limit, optional, default 30.
 
 GET /mostPopular  
 {  
-count: {count} (optional)  
+limit: someLimit (optional)  
 }  
 
 Response Body:  

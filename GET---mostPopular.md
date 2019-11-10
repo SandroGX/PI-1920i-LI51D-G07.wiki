@@ -7,3 +7,8 @@ GET /mostPopular
 {  
 count: {count} (optional)  
 }  
+
+Response Body:  
+{  
+games: [ { name: someName, id: someId, description: someDes }, ...]  
+}  

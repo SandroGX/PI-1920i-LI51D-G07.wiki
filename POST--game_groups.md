@@ -10,5 +10,5 @@ games: [id0, id1, ...]
 
 Response Body:  
 {  
-id: newGroupId    
+droup_Id: newGroupId    
 }

@@ -9,8 +9,8 @@ groups:
 [  
 {  
 name: someName,  
-description: someDescription,  
-games: [id0, id1, ...]  
+id: someId,  
+description: someDes  
 },  
 ... ]    
 }

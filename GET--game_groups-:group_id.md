@@ -10,7 +10,9 @@ id: someId,
 description: someDes  
 games:  
 [  
+{  
 name: someName,  
 id: someId  
+}  
 ...]  
 }

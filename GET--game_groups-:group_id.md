@@ -1,7 +1,7 @@
-## GET /game_groups/:id
+## GET /game_groups/:group_id
 Use to get details of group of games.  
 
-GET /game_groups/:id  
+GET /game_groups/:group_id  
 
 Response Body:  
 {    

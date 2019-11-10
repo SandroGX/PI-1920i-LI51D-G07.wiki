@@ -5,8 +5,10 @@ GET /search
 
 Response Body:  
 {  
+game: {  
 name: someName,  
 id: someId,  
 description = someDes,  
-...    
+...  
+}    
 }

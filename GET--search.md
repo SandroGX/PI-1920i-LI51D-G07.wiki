@@ -5,3 +5,8 @@ GET /search
 {  
 name: {name}  (required)  
 }  
+
+Response Body:  
+{  
+games: [ { name: someName, id: someId, description: someDes }, ...]  
+}

@@ -1,7 +1,7 @@
-## POST /groups
+## POST /game_groups
 Use to create a group of games.  
 
-POST /groups  
+POST /game_groups  
 {  
 name: someName  (required)  
 description: someDescription  

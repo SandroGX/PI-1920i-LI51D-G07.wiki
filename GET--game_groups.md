@@ -6,9 +6,11 @@ GET /game_groups
 Response Body:  
 {  
 groups:  
-[  
+[ 
+{ 
 name: someName,  
 description: someDescription,  
-games: [id0, id1, ...],  
+games: [id0, id1, ...]
+},  
 ... ]    
 }
